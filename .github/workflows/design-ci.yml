@@ -4,10 +4,12 @@
 # Uses the published action. Until usedesignci/designci-action has its v1 tag
 # (first npm release of the CLI), the npx form in the README does the same job.
 name: design-ci
+# Pull requests only, deliberately: the demo's main branch carries seeded
+# drift, so a push trigger would pin a permanent red X on every commit and
+# make the repo look broken rather than demonstrative. Open a PR touching
+# tokens.css to see the check at work.
 on:
   pull_request:
-  push:
-    branches: [main]
 
 jobs:
   check:
