@@ -1,0 +1,60 @@
+/* Beacon app styles: every value comes from tokens.css… except one. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 15px/1.5 Inter, system-ui, sans-serif;
+  background: var(--color-surface-page);
+  color: var(--color-text-body);
+}
+
+.wrap { max-width: 40rem; margin: 0 auto; padding: var(--space-6); }
+
+h1 {
+  color: var(--color-text-heading);
+  font-size: 20px;
+  margin: 0 0 var(--space-4);
+}
+
+.card {
+  background: var(--color-surface-card);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-6);
+  margin-bottom: var(--space-4);
+}
+
+.card h2 { color: var(--color-text-heading); font-size: 16px; margin: 0 0 var(--space-2); }
+.card p  { margin: 0 0 var(--space-4); }
+
+.button {
+  display: inline-block;
+  border: 0;
+  border-radius: var(--radius-control);
+  padding: var(--space-2) var(--space-4);
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: var(--color-brand-primary);
+  cursor: pointer;
+  transition: background var(--motion-quick) ease;
+}
+.button:hover { background: var(--color-brand-emphasis); }
+
+.button--danger {
+  /* The danger token never landed in tokens.css, so this is hardcoded —
+   * exactly the drift `designci check` reports as a missing token. */
+  background: #e11d48;
+}
+
+.badge {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 0 var(--space-2);
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  background: var(--color-state-success);
+}

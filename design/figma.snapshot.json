@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "id": "figma",
+    "kind": "figma",
+    "role": "design",
+    "label": "Figma",
+    "origin": "Beacon design system.fig"
+  },
+  "tokens": [
+    {
+      "id": "color.brand.primary",
+      "sourceId": "figma",
+      "path": [
+        "color",
+        "brand",
+        "primary"
+      ],
+      "type": "color",
+      "raw": "#6366f1",
+      "value": {
+        "kind": "color",
+        "raw": "#6366f1",
+        "rgba": {
+          "r": 99,
+          "g": 102,
+          "b": 241,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "color.brand.emphasis",
+      "sourceId": "figma",
+      "path": [
+        "color",
+        "brand",
+        "emphasis"
+      ],
+      "type": "color",
+      "raw": "#4f46e5",
+      "value": {
+        "kind": "color",
+        "raw": "#4f46e5",
+        "rgba": {
+          "r": 79,
+          "g": 70,
+          "b": 229,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "color.surface.page",
+      "sourceId": "figma",
+      "path": [
+        "color",
+        "surface",
+        "page"
+      ],
+      "type": "color",
+      "raw": "#f8fafc",
+      "value": {
+        "kind": "color",
+        "raw": "#f8fafc",
+        "rgba": {
+          "r": 248,
+          "g": 250,
+          "b": 252,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "color.surface.card",
+      "sourceId": "figma",
+      "path": [
+        "color",
+        "surface",
+        "card"
+      ],
+      "type": "color",
+      "raw": "#ffffff",
+      "value": {
+        "kind": "color",
+        "raw": "#ffffff",
+        "rgba": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "color.text.heading",
+      "sourceId": "figma",
+      "path": [
+        "color",
+        "text",
+        "heading"
+      ],
+      "type": "color",
+      "raw": "#0f172a",
+      "value": {
+        "kind": "color",
+        "raw": "#0f172a",
+        "rgba": {
+          "r": 15,
+          "g": 23,
+          "b": 42,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "color.text.body",
+      "sourceId": "figma",
+      "path": [
+        "color",
+        "text",
+        "body"
+      ],
+      "type": "color",
+      "raw": "#475569",
+      "value": {
+        "kind": "color",
+        "raw": "#475569",
+        "rgba": {
+          "r": 71,
+          "g": 85,
+          "b": 105,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "color.border.subtle",
+      "sourceId": "figma",
+      "path": [
+        "color",
+        "border",
+        "subtle"
+      ],
+      "type": "color",
+      "raw": "#e2e8f0",
+      "value": {
+        "kind": "color",
+        "raw": "#e2e8f0",
+        "rgba": {
+          "r": 226,
+          "g": 232,
+          "b": 240,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "color.state.success",
+      "sourceId": "figma",
+      "path": [
+        "color",
+        "state",
+        "success"
+      ],
+      "type": "color",
+      "raw": "#059669",
+      "value": {
+        "kind": "color",
+        "raw": "#059669",
+        "rgba": {
+          "r": 5,
+          "g": 150,
+          "b": 105,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "color.state.danger",
+      "sourceId": "figma",
+      "path": [
+        "color",
+        "state",
+        "danger"
+      ],
+      "type": "color",
+      "raw": "#e11d48",
+      "value": {
+        "kind": "color",
+        "raw": "#e11d48",
+        "rgba": {
+          "r": 225,
+          "g": 29,
+          "b": 72,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "space.1",
+      "sourceId": "figma",
+      "path": [
+        "space",
+        "1"
+      ],
+      "type": "dimension",
+      "raw": "4",
+      "value": {
+        "kind": "dimension",
+        "raw": "4",
+        "px": 4,
+        "unit": "px"
+      }
+    },
+    {
+      "id": "space.2",
+      "sourceId": "figma",
+      "path": [
+        "space",
+        "2"
+      ],
+      "type": "dimension",
+      "raw": "8",
+      "value": {
+        "kind": "dimension",
+        "raw": "8",
+        "px": 8,
+        "unit": "px"
+      }
+    },
+    {
+      "id": "space.3",
+      "sourceId": "figma",
+      "path": [
+        "space",
+        "3"
+      ],
+      "type": "dimension",
+      "raw": "12",
+      "value": {
+        "kind": "dimension",
+        "raw": "12",
+        "px": 12,
+        "unit": "px"
+      }
+    },
+    {
+      "id": "space.4",
+      "sourceId": "figma",
+      "path": [
+        "space",
+        "4"
+      ],
+      "type": "dimension",
+      "raw": "16",
+      "value": {
+        "kind": "dimension",
+        "raw": "16",
+        "px": 16,
+        "unit": "px"
+      }
+    },
+    {
+      "id": "space.6",
+      "sourceId": "figma",
+      "path": [
+        "space",
+        "6"
+      ],
+      "type": "dimension",
+      "raw": "24",
+      "value": {
+        "kind": "dimension",
+        "raw": "24",
+        "px": 24,
+        "unit": "px"
+      }
+    },
+    {
+      "id": "radius.control",
+      "sourceId": "figma",
+      "path": [
+        "radius",
+        "control"
+      ],
+      "type": "dimension",
+      "raw": "6",
+      "value": {
+        "kind": "dimension",
+        "raw": "6",
+        "px": 6,
+        "unit": "px"
+      }
+    },
+    {
+      "id": "radius.card",
+      "sourceId": "figma",
+      "path": [
+        "radius",
+        "card"
+      ],
+      "type": "dimension",
+      "raw": "12",
+      "value": {
+        "kind": "dimension",
+        "raw": "12",
+        "px": 12,
+        "unit": "px"
+      }
+    },
+    {
+      "id": "motion.quick",
+      "sourceId": "figma",
+      "path": [
+        "motion",
+        "quick"
+      ],
+      "type": "duration",
+      "raw": "160ms",
+      "value": {
+        "kind": "duration",
+        "raw": "160ms",
+        "ms": 160
+      }
+    },
+    {
+      "id": "shadow.card",
+      "sourceId": "figma",
+      "path": [
+        "shadow",
+        "card"
+      ],
+      "type": "shadow",
+      "raw": "[{\"type\":\"DROP_SHADOW\",\"offset\":{\"x\":0,\"y\":1},\"radius\":2,\"spread\":0,\"color\":\"#0f172a0f\"},{\"type\":\"DROP_SHADOW\",\"offset\":{\"x\":0,\"y\":4},\"radius\":12,\"spread\":0,\"color\":\"#0f172a14\"}]",
+      "value": {
+        "kind": "shadow",
+        "raw": "[{\"type\":\"DROP_SHADOW\",\"offset\":{\"x\":0,\"y\":1},\"radius\":2,\"spread\":0,\"color\":\"#0f172a0f\"},{\"type\":\"DROP_SHADOW\",\"offset\":{\"x\":0,\"y\":4},\"radius\":12,\"spread\":0,\"color\":\"#0f172a14\"}]",
+        "layers": [
+          {
+            "offsetX": {
+              "kind": "dimension",
+              "raw": "0",
+              "px": 0,
+              "unit": "px"
+            },
+            "offsetY": {
+              "kind": "dimension",
+              "raw": "1",
+              "px": 1,
+              "unit": "px"
+            },
+            "blur": {
+              "kind": "dimension",
+              "raw": "2",
+              "px": 2,
+              "unit": "px"
+            },
+            "spread": {
+              "kind": "dimension",
+              "raw": "0",
+              "px": 0,
+              "unit": "px"
+            },
+            "color": {
+              "kind": "color",
+              "raw": "#0f172a0f",
+              "rgba": {
+                "r": 15,
+                "g": 23,
+                "b": 42,
+                "a": 0.06
+              }
+            },
+            "inset": false
+          },
+          {
+            "offsetX": {
+              "kind": "dimension",
+              "raw": "0",
+              "px": 0,
+              "unit": "px"
+            },
+            "offsetY": {
+              "kind": "dimension",
+              "raw": "4",
+              "px": 4,
+              "unit": "px"
+            },
+            "blur": {
+              "kind": "dimension",
+              "raw": "12",
+              "px": 12,
+              "unit": "px"
+            },
+            "spread": {
+              "kind": "dimension",
+              "raw": "0",
+              "px": 0,
+              "unit": "px"
+            },
+            "color": {
+              "kind": "color",
+              "raw": "#0f172a14",
+              "rgba": {
+                "r": 15,
+                "g": 23,
+                "b": 42,
+                "a": 0.08
+              }
+            },
+            "inset": false
+          }
+        ]
+      }
+    }
+  ],
+  "diagnostics": []
+}

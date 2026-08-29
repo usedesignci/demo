@@ -1,0 +1,19 @@
+# Design CI on every pull request: inline annotations at the drifted lines,
+# a job summary with the health score, and a red check on unaccepted drift.
+#
+# Uses the published action. Until usedesignci/designci-action has its v1 tag
+# (first npm release of the CLI), the npx form in the README does the same job.
+name: design-ci
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: usedesignci/designci-action@v1
+        with:
+          version: latest

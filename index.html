@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beacon — Design CI demo</title>
+  <link rel="stylesheet" href="src/styles/tokens.css">
+  <link rel="stylesheet" href="src/styles/app.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>Beacon</h1>
+
+    <section class="card">
+      <h2>Deploy status <span class="badge">healthy</span></h2>
+      <p>Everything on this page is styled from <code>tokens.css</code> —
+      the same custom properties Design CI compares against the Figma file.</p>
+      <button class="button">Redeploy</button>
+      <button class="button button--danger">Roll back</button>
+    </section>
+
+    <section class="card">
+      <h2>Spot the drift</h2>
+      <p>The buttons above render with a 4px radius; the design system says 6px.
+      The roll-back button's red is hardcoded because the danger token never
+      shipped. <code>npx designci check</code> finds both, plus a duplicate.</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "name": "Beacon",
+  "sources": [
+    { "id": "figma", "kind": "figma", "path": "design/figma.snapshot.json" },
+    { "id": "css", "kind": "css", "path": "src/styles/tokens.css" }
+  ],
+  "rules": {
+    "token-value-mismatch": "error",
+    "missing-token": "warn",
+    "duplicate-token": "warn"
+  },
+  "mappings": [
+    { "figma": "color.brand.primary", "css": "--color-brand-primary" },
+    { "figma": "color.brand.emphasis", "css": "--color-brand-emphasis" },
+    { "figma": "color.surface.page", "css": "--color-surface-page" },
+    { "figma": "color.surface.card", "css": "--color-surface-card" },
+    { "figma": "color.text.heading", "css": "--color-text-heading" },
+    { "figma": "color.text.body", "css": "--color-text-body" },
+    { "figma": "color.border.subtle", "css": "--color-border-subtle" },
+    { "figma": "color.state.success", "css": "--color-state-success" },
+    { "figma": "space.1", "css": "--space-1" },
+    { "figma": "space.2", "css": "--space-2" },
+    { "figma": "space.3", "css": "--space-3" },
+    { "figma": "space.4", "css": "--space-4" },
+    { "figma": "space.6", "css": "--space-6" },
+    { "figma": "radius.control", "css": "--radius-control" },
+    { "figma": "radius.card", "css": "--radius-card" },
+    { "figma": "motion.quick", "css": "--motion-quick" },
+    { "figma": "shadow.card", "css": "--shadow-card" }
+  ]
+}

@@ -1,0 +1,43 @@
+/* Beacon design tokens — the shipped values.
+ *
+ * Three of these have drifted from the Figma file. Run `npx designci check`
+ * to find them; this comment is the only spoiler. */
+
+:root {
+  /* Brand */
+  --color-brand-primary: rgb(99 102 241);
+  --color-brand-emphasis: #4f46e5;
+
+  /* Surfaces */
+  --color-surface-page: #f8fafc;
+  --color-surface-card: #fff;
+
+  /* Text */
+  --color-text-heading: #0f172a;
+  --color-text-body: #475569;
+
+  --color-border-subtle: #e2e8f0;
+
+  /* States — danger never made it in; app.css hardcodes it */
+  --color-state-success: #059669;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+
+  /* Radii */
+  --radius-control: 4px; /* design says 6px */
+  --radius-card: 0.75rem;
+
+  /* Elevation */
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.06), 0 4px 12px rgba(15, 23, 42, 0.08);
+
+  /* Motion */
+  --motion-quick: 0.16s;
+
+  /* A stray alias of the brand colour under a second name */
+  --color-primary: #6366f1;
+}
