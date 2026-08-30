@@ -325,6 +325,27 @@
       }
     },
     {
+      "id": "color.blue.400",
+      "sourceId": "figma",
+      "path": [
+        "color",
+        "blue",
+        "400"
+      ],
+      "type": "color",
+      "raw": "#1283e0",
+      "value": {
+        "kind": "color",
+        "raw": "#1283e0",
+        "rgba": {
+          "r": 18,
+          "g": 131,
+          "b": 224,
+          "a": 1
+        }
+      }
+    },
+    {
       "id": "shadow.card",
       "sourceId": "figma",
       "path": [
@@ -416,5 +437,5 @@
     }
   ],
   "diagnostics": [],
-  "exportedAt": "2026-08-30T21:05:59.681Z"
+  "exportedAt": "2026-08-30T21:15:37.269Z"
 }
