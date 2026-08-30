@@ -17,14 +17,14 @@
         "primary"
       ],
       "type": "color",
-      "raw": "#f163a8",
+      "raw": "#4f46e5",
       "value": {
         "kind": "color",
-        "raw": "#f163a8",
+        "raw": "#4f46e5",
         "rgba": {
-          "r": 241,
-          "g": 99,
-          "b": 168,
+          "r": 79,
+          "g": 70,
+          "b": 229,
           "a": 1
         }
       }
@@ -416,5 +416,5 @@
     }
   ],
   "diagnostics": [],
-  "exportedAt": "2026-08-30T20:46:55.994Z"
+  "exportedAt": "2026-08-30T20:48:05.857Z"
 }
