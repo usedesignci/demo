@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "fingerprint": "duplicate-token|duplicate-value|css|--color-primary|color.primary|css|--color-brand-primary",
+      "ruleId": "duplicate-token",
+      "code": "duplicate-value",
+      "sourceId": "css",
+      "tokenId": "--color-primary",
+      "tokenName": "color.primary"
+    },
+    {
+      "fingerprint": "missing-token|missing-token|css||color.blue.400|figma|color.blue.400",
+      "ruleId": "missing-token",
+      "code": "missing-token",
+      "sourceId": "css",
+      "tokenName": "color.blue.400"
+    },
+    {
+      "fingerprint": "missing-token|missing-token|css||color.state.danger|figma|color.state.danger",
+      "ruleId": "missing-token",
+      "code": "missing-token",
+      "sourceId": "css",
+      "tokenName": "color.state.danger"
+    },
+    {
+      "fingerprint": "token-value-mismatch|value-mismatch|css|--color-brand-primary|color.brand.primary|figma|color.brand.primary",
+      "ruleId": "token-value-mismatch",
+      "code": "value-mismatch",
+      "sourceId": "css",
+      "tokenId": "--color-brand-primary",
+      "tokenName": "color.brand.primary"
+    },
+    {
+      "fingerprint": "token-value-mismatch|value-mismatch|css|--radius-control|radius.control|figma|radius.control",
+      "ruleId": "token-value-mismatch",
+      "code": "value-mismatch",
+      "sourceId": "css",
+      "tokenId": "--radius-control",
+      "tokenName": "radius.control"
+    }
+  ]
+}

@@ -17,14 +17,14 @@
         "primary"
       ],
       "type": "color",
-      "raw": "#6366f1",
+      "raw": "#514f6e",
       "value": {
         "kind": "color",
-        "raw": "#6366f1",
+        "raw": "#514f6e",
         "rgba": {
-          "r": 99,
-          "g": 102,
-          "b": 241,
+          "r": 81,
+          "g": 79,
+          "b": 110,
           "a": 1
         }
       }
@@ -325,6 +325,27 @@
       }
     },
     {
+      "id": "color.blue.400",
+      "sourceId": "figma",
+      "path": [
+        "color",
+        "blue",
+        "400"
+      ],
+      "type": "color",
+      "raw": "#1283e0",
+      "value": {
+        "kind": "color",
+        "raw": "#1283e0",
+        "rgba": {
+          "r": 18,
+          "g": 131,
+          "b": 224,
+          "a": 1
+        }
+      }
+    },
+    {
       "id": "shadow.card",
       "sourceId": "figma",
       "path": [
@@ -415,5 +436,6 @@
       }
     }
   ],
-  "diagnostics": []
+  "diagnostics": [],
+  "exportedAt": "2026-08-30T21:15:37.269Z"
 }
