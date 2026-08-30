@@ -4,6 +4,11 @@ A tiny product page whose design system has quietly drifted from its Figma
 file, and the check that catches it. Clone, run one command, watch it fail for
 the right reasons, fix the drift, watch it pass.
 
+📚 **[Full Design CI documentation](https://github.com/usedesignci/designci/tree/main/docs)** —
+[getting started](https://github.com/usedesignci/designci/blob/main/docs/getting-started.md) ·
+[rules](https://github.com/usedesignci/designci/blob/main/docs/rules.md) ·
+[the Figma plugin](https://github.com/usedesignci/designci/blob/main/docs/figma-plugin.md)
+
 ```bash
 git clone https://github.com/usedesignci/demo && cd demo
 npx designci check
