@@ -29,7 +29,7 @@
   --space-6: 1.5rem;
 
   /* Radii */
-  --radius-control: 4px; /* design says 6px */
+  --radius-control: 5px; /* still not the 6px the design asks for */
   --radius-card: 0.75rem;
 
   /* Elevation */
